@@ -1,0 +1,14 @@
+aioboto3
+boto3
+botocore
+pandas
+openai
+python-dotenv
+autogen
+autogen_agentchat
+autogen_core
+autogen_ext
+wandb
+tqdm
+openai
+PyPDF2

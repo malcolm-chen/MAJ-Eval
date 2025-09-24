@@ -1,0 +1,561 @@
+story_title,section_id,story_content,QA-pair,Grammar Correctness,Answer Relevancy,Contextual Consistency,Children's Education Appropriateness,Generator (Model/Human)
+enchanted-wreath,1,"Once upon a time there lived near a forest a man and his wife and two girls; one girl was the daughter of the man, and the other the daughter of his wife; and the man's daughter was good and beautiful, but the woman's daughter was cross and ugly. However, her mother did not know that, but thought her the most bewitching maiden that ever was seen.",what is the opposite of ugly? beautiful.,5,5,4.75,4.5,GPT-4
+enchanted-wreath,2,"One day the man called to his daughter and bade her come with him into the forest to cut wood. They worked hard all day, but in spite of the chopping they were very cold, for it rained heavily, and when they returned home, they were wet through. Then, to his vexation, the man found that he had left his axe behind him, and he knew that if it lay all night in the mud it would become rusty and useless. So he said to his wife:
+ 
+ 'I have dropped my axe in the forest, bid your daughter go and fetch it, for mine has worked hard all day and is both wet and weary.'",what do you use to cut wood? an axe.,5,4.75,4.75,4,GPT-4
+enchanted-wreath,3,"But the wife answered:
+ 
+ 'If your daughter is wet already, it is all the more reason that she should go and get the axe. Besides, she is a great strong girl, and a little rain will not hurt her, while my daughter would be sure to catch a bad cold.'
+ 
+ By long experience the man knew there was no good saying any more, and with a sigh he told the poor girl she must return to the forest for the axe.",where does rain come from? clouds.,5,4.75,5,5,GPT-4
+enchanted-wreath,7,"How absurd to walk about on such a pouring night, dressed up like that,' she remarked crossly, and roughly pulled off the wreath as she spoke, to place it on her own daughter. As she did so the roses became withered and brown, and the birds flew out of the window.
+ 
+ 'See what a trumpery thing it is!' cried the stepmother; 'and now take your supper and go to bed, for it is near upon midnight.'
+ 
+ But though she pretended to despise the wreath, she longed none the less for her daughter to have one like it.
+ 
+ Now it happened that the next evening the father, who had been alone in the forest, came back a second time without his axe. The stepmother's heart was glad when she saw this, and she said quite mildly:
+ 
+ 'Why, you have forgotten your axe again, you careless man! But now your daughter shall stay at home, and mine shall go and bring it back'; and throwing a cloak over the girl's shoulders, she bade her hasten to the forest.",what is the opposite of careless? careful.,5,5,4.75,4.75,GPT-4
+enchanted-wreath,19,"The next morning he went to the false bride's room, but her ladies told him she would neither speak nor get up, though she ate everything they set before her. The prince was sorely perplexed as to what could be the matter with her, for naturally he could not guess that she was expecting her mother to return every moment, and to remove the spell the doves had laid upon her, and meanwhile was afraid to speak lest she should betray herself. At length he made up his mind to summon all the court physicians; he did not tell her what he was going to do, lest it should make her worse, but he went himself and begged the four learned leeches attached to the king's person to follow him to the princess's apartments. Unfortunately, as they entered, the princess was so enraged at the sight of them that she forgot all about the doves, and shrieked out: 'Dirty creatures! dirty creatures!' which so offended the physicians that they left the room at once, and nothing that the prince could say would prevail on them to remain. He then tried to persuade his wife to send them a message that she was sorry for her rudeness, but not a word would she say.",what does a physician do? helps sick people.,4,4.75,4.75,4.75,GPT-4
+enchanted-wreath,23,"The very next morning the stepmother arrived at the palace with an ointment that the old witch had given her to place upon her daughter's tongue, which would break the dove's spell, if the rightful bride had really been drowned in the sea; if not, then it would be useless. The mother assured her that she had seen her stepdaughter sink, and that there was no fear that she would ever come up again; but, to make all quite safe, the old woman might bewitch the girl; and so she did. After that the wicked stepmother travelled all through the night to get to the palace as soon as possible, and made her way straight into her daughter's room.",what is a substance that is often used to relieve pain or heal injury? ointment.,5,4.5,4.25,3.25,GPT-4
+enchanted-wreath,24,"I have got it! I have got it!' she cried triumphantly, and laid the ointment on her daughter's tongue.
+ 
+ 'Now what do you say?' she asked proudly.
+ 
+ 'Dirty creatures! dirty creatures!' answered the daughter; and the mother wrung her hands and wept, as she knew that all her plans had failed.
+ 
+ At this moment the prince entered with his real wife. 'You both deserved death,' he said, 'and if it were left to me, you should have it. But the princess has begged me to spare your lives, so you will be put into a ship and carried off to a desert island, where you will stay till you die.'
+ 
+ Then the ship was made ready and the wicked woman and her daughter were placed in it, and it sailed away, and no more was heard of them. But the prince and his wife lived together long and happily, and ruled their people well.",what is the opposite of triumphantly? sadly.,4.75,4.75,4.75,4.5,GPT-4
+four-shilling-piece,1,"Once upon a time there was a poor woman, who lived in a wretched hut far
+ away from the village. She had but little to bite and less to burn, so
+ she sent her little boy to the forest to gather wood. He skipped and
+ leaped, and leaped and skipped, in order to keep warm, for it was a
+ cold, gray autumn day, and whenever he had gathered a root or a branch
+ to add to his bundle, he had to slap his arms against his shoulders, for
+ the cold made his hands as red as the whortleberry bushes over which he
+ walked. When he had filled his barrow, and was wandering homeward, he
+ crossed a field of stubble. There he saw lying a jagged white stone. ""O,
+ you poor old stone, how white and pale you are! You must be freezing
+ terribly!"" said the boy; took off his jacket, and laid it over the
+ stone. And when he came back home with his wood, his mother asked
+ him how it was that he was going around in the autumn cold in his
+ shirt-sleeves. He told her that he had seen a jagged old stone, quite
+ white and pale with the frost, and that he had given it his jacket. ""You
+ fool,"" said the woman, ""do you think a stone can freeze? And even if it
+ had chattered with frost, still, charity begins at home. Your clothes
+ cost enough as it is, even when you don't hang them on the stones out
+ in the field!""--and with that she drove the boy out again to fetch his
+ jacket. When he came to the stone, the stone had turned around, and had
+ raised itself from the ground on one side.",what season comes after summer? autumn.,5,5,4.75,5,GPT-4
+four-shilling-piece,2,"""Yes, and I'm sure it is because you have the jacket, poor fellow!"" said the boy. But when he looked more closely, there was a chest full of bright silver coins under the stone. ""That must be stolen money,"" thought the boy, ""for no one
+ lays money honestly earned under stones in the wood."" And he took the
+ chest, and carried it down to the pond nearby, and threw in the whole
+ pile of money. But a four-shilling piece was left swimming on the top
+ of the water. ""Well, this one is honest, for whatever is honest will
+ float,"" said the boy. And he took the four-shilling piece and the jacket
+ home with him. He told his mother what had happened to him, that the
+ stone had turned around, and that he had found a chest full of silver
+ coins, and had thrown it into the pond because it was stolen money. ""But
+ a four-shilling piece floated, and that I took along, because it was
+ honest,"" said the boy. ""You are a fool,"" said the woman--for she was as
+ angry as could be--""if nothing were honest save what floats on the
+ water, there would be but little honesty left in the world. And if
+ the money had been stolen ten times over, still you had found it, and
+ charity begins at home. If you had kept the money, we might have passed
+ the rest of our lives in peace and comfort. But you are a dunderhead and
+ will stay a dunderhead, and I won't be tormented and burdened with you
+ any longer. Now you must get out and earn your own living.""",where is a chest usually found? in a pirate ship.,5,3.75,4.5,3.25,GPT-4
+four-shilling-piece,4,"Now when the merchant had discharged his cargo in foreign parts and had
+ reloaded, and had bought what his servants had desired, he went back to
+ his ship, and was about to shove off. Not until then did he remember
+ that the scullion had given him a four-shilling piece, with which to
+ buy him something. ""Must I go up to the city again because of this
+ four-shilling piece? One only has one's troubles when one bothers with
+ such truck,"" thought the merchant. Then along came a woman with a bag on
+ her back. ""What have you in your bag, granny?"" asked the merchant. ""O,
+ it is only a cat! I can feed her no longer, and so I want to throw her
+ into the sea in order to get rid of her,"" said the old woman. ""The boy
+ told me to buy whatever I could get for the four-shilling piece,"" said
+ the merchant to himself, and asked the woman whether he could have her
+ cat for four shillings. The woman agreed without delay, and the bargain
+ was closed.",what can a cat do? meow.,4.5,3.5,4,4.5,GPT-4
+four-shilling-piece,6,"""Eating is hard work in this country,"" said the merchant. ""How is it
+ the folk here have no cats?"" ""Cats?"" said the people: they did not know
+ what they were. Then the merchant had the cat that he had bought for the
+ scullion brought, and when the cat went over the table, the mice had to
+ hurry into their holes, and not in the memory of man had the people been
+ able to eat in such comfort. Then they begged and implored the merchant
+ to sell them his cat. At last he said he would let them have her; but he
+ wanted a hundred dollars for her, and this they paid, and thanked him
+ kindly into the bargain.",what do cats chase? mice.,5,4.75,4.5,4.5,GPT-4
+four-shilling-piece,7,"Then the merchant sailed on, but no sooner had he reached the high seas
+ than he saw the cat sitting at the top of the main-mast. And immediately
+ after another storm and tempest arose, far worse than the first one, and
+ he drifted and drifted, till he came to a land where he had never yet
+ been. Again the merchant went to a tavern, and here, too, the table was
+ covered with switches; but they were much larger and longer than at the
+ place where he had first been. And they were much needed; for there were
+ a good many more mice, and they were twice the size of those he had
+ first seen.",what is the purpose of a sail on a ship? to move the ship.,4.75,4.75,4.25,4.5,GPT-4
+four-shilling-piece,8,"Here he again sold his cat, and this time he received two hundred
+ dollars for her, and that without any haggling. But when he had sailed
+ off and was out at sea a way, there sat the cat up in the mast. And the
+ storm at once began again, and finally he was again driven to a land in
+ which he had never been. Again he turned in at a tavern, and there the
+ table was also covered with switches; but every switch was a yard and a
+ half long, and as thick as a small broom, and the people told him that
+ they knew of nothing more disagreeable than to sit down to eat, for
+ there were great, ugly rats by the thousand. Only with toil and trouble
+ could one manage to shove a bite of something into one's mouth once in a
+ while, so hard was it to defend oneself against the rats. Then the cat
+ was again brought from the ship, and now the people could eat in peace.
+ They begged and pleaded that the merchant sell them his cat; and for a
+ long time he refused; but at last he promised that they should have her
+ for three hundred dollars. And they paid him, and thanked him, and
+ blessed him into the bargain.",what does a cat eat? rats.,5,4.5,4.25,4.5,GPT-4
+four-shilling-piece,9,"Now when the merchant was out at sea again, he considered how much the
+ boy had gained with the four-shilling piece he had given him. ""Well, he
+ shall have some of the money,"" said the merchant to himself, ""but not
+ all of it. For he has to thank me for the cat, which I bought for him,
+ and charity begins at home.""
+ 
+ But while the merchant was thinking these thoughts, such a storm and
+ tempest arose that all thought the ship would sink. Then the merchant
+ realized that there was nothing left for him to do but to promise that
+ the boy should have all the money. No sooner had he made his vow, than
+ the weather turned fair, and he had a favoring wind for his journey
+ home. And when he landed, he gave the youth the six hundred dollars and
+ his daughter to boot. For now the scullion was as rich as the merchant
+ himself and richer, and thereafter he lived in splendor and happiness.
+ And he took in his mother and treated her kindly. ""For I do not believe
+ that charity begins at home,"" said the youth.",what do you use to travel on the sea? a ship.,5,5,4.75,4.75,GPT-4
+golden-goose,1,"THERE was once a man who had three sons. The youngest of them was called Dullhead, and was sneered and jeered at and snubbed on every possible opportunity.
+ 
+ One day it happened that the eldest son wished to go into the forest to cut wood, and before he started his mother gave him a fine rich cake and a bottle of wine, so that he might be sure not to suffer from hunger or thirst.
+ 
+ When he reached the forest he met a little old grey man who wished him 'Good-morning,' and said: 'Do give me a piece of that cake you have got in your pocket, and let me have a draught of your wine-I am so hungry and thirsty.'",what is the opposite of youngest? oldest.,5,4.75,4.5,4,GPT-4
+golden-goose,4,"When he got to the forest, he too met the little grey old man, who greeted him and said: 'Give me a piece of your cake and a draught from your bottle; I am so hungry and thirsty.'
+ 
+ And Dullhead replied: 'I've only got a cinder-cake and some sour beer, but if you care to have that, let us sit down and eat.'
+ 
+ So they sat down, and when Dullhead brought out his cake he found it had turned into a fine rich cake, and the sour beer into excellent wine. Then they ate and drank, and when they had finished the little man said: 'Now I will bring you luck, because you have a kind heart and are willing to share what you have with others. There stands an old tree; cut it down, and amongst its roots you'll find something.' With that the little man took leave.",what do you use to cut down a tree? an axe.,4.75,4.75,4.25,3.5,GPT-4
+golden-goose,5,"Then Dullhead fell to at once to hew down the tree, and when it fell he found amongst its roots a goose, whose feathers were all of pure gold. He lifted it out, carried it off, and took it with him to an inn where he meant to spend the night.
+ 
+ Now the landlord of the inn had three daughters, and when they saw the goose they were filled with curiosity as to what this wonderful bird could be, and each longed to have one of its golden feathers.
+ 
+ The eldest thought to herself: 'No doubt I shall soon find a good opportunity to pluck out one of its feathers,' and the first time Dullhead happened to leave the room she caught hold of the goose by its wing. But, lo and behold! her fingers seemed to stick fast to the goose, and she could not take her hand away.",what is a baby goose called? a gosling.,5,5,4.5,4.75,GPT-4
+golden-goose,7,"Next morning Dullhead tucked the goose under his arm and went off, without in the least troubling himself about the three girls who were hanging on to it. They just had to run after him right or left as best they could. In the middle of a field they met the parson, and when he saw this procession he cried: 'For shame, you bold girls! What do you mean by running after a young fellow through the fields like that? Do you call that proper behaviour?' And with that he caught the youngest girl by the hand to try and draw her away. But directly he touched her he hung on himself, and had to run along with the rest of them.
+ 
+ Not long after the clerk came that way, and was much surprised to see the parson following the footsteps of three girls. 'Why, where is your reverence going so fast?' cried he; 'don't forget there is to be a christening to-day;' and he ran after him, caught him by the sleeve, and hung on to it himself: As the five of them trotted along in this fashion one after the other, two peasants were coming from their work with their hoes. On seeing them the parson called out and begged them to come and rescue him and the clerk. But no sooner did they touch the clerk than they stuck on too, and so there were seven of them running after Dullhead and his goose.",what tool do farmers use to break up soil? a hoe.,5,5,4.75,4.25,GPT-4
+golden-goose,9,"Dullhead asked him what he was taking so much to heart, and the man answered: 'I don't know how I am ever to quench this terrible thirst I am suffering from. Cold water doesn't suit me at all. To be sure I've emptied a whole barrel of wine, but what is one drop on a hot stone?'
+ 
+ 'I think I can help you,' said Dullhead. 'Come with me, and you shall drink to your heart's content.' So he took him to the King's cellar, and the man sat down before the huge casks and drank and drank till he drank up the whole contents of the cellar before the day closed.",what is usually stored in a cellar? wine.,4.75,4.25,4.25,4.25,GPT-4
+golden-goose,10,"Then Dullhead asked once more for his bride, but the King felt vexed at the idea of a stupid fellow whom people called 'Dullhead' carrying off his daughter, and he began to make fresh conditions. He required Dullhead to find a man who could eat a mountain of bread. Dullhead did not wait to consider long but went straight off to the forest, and there on the same spot sat a man who was drawing in a strap as tight as he could round his body, and making a most woeful face the while. Said he: 'I've eaten up a whole oven full of loaves, but what's the good of that to anyone who is as hungry as I am? I declare my stomach feels quite empty, and I must draw my belt tight if I'm not to die of starvation.'
+ 
+ Dullhead was delighted, and said: 'Get up and come with me, and you shall have plenty to eat,' and he brought him to the King's Court.",what does a king wear on his head? a crown.,5,5,5,4.75,GPT-4
+golden-goose,12,"Again Dullhead started off to the forest, and there he found the little old grey man with whom he had shared his cake, and who said: 'I have eaten and I have drunk for you, and now I will give you the ship. I have done all this for you because you were kind and merciful to me.'
+ 
+ Then he gave Dullhead a ship which could sail on land or water, and when the King saw it he felt he could no longer refuse him his daughter.
+ 
+ So they celebrated the wedding with great rejoicings; and after the King's death Dullhead succeeded to the kingdom, and lived happily with his wife for many years after.",what do you need to sail a ship? water.,4.5,4,4.5,4.25,GPT-4
+happy-hunter-skillful-fisher,9,"While he was still speaking his brother stopped him, and cried out fiercely:
+ 
+ ""Lost my hook! It is just what I expected. For this reason, when you first proposed your plan of changing over our occupations I was really against it, but you seemed to wish it so much that I gave in and allowed you to do as you wished. The mistake of our trying unfamiliar tasks is soon seen! And you have done badly. I will not return you your bow and arrow till you have found my hook. Look to it that you find it and return it to me quickly.""",what do you use a fishing hook for? fishing.,5,4.25,4.25,4.5,GPT-4
+happy-hunter-skillful-fisher,19,"As the two ladies leaned over the side of the well to let down their golden buckets, which they did every day in the year, they saw reflected in the deep still water the face of a handsome youth gazing at them from amidst the branches of the tree in whose shade they stood. Never before had they seen the face of mortal man; they were frightened, and drew back quickly with their golden buckets in their hands. Their curiosity, however, soon gave them courage, and they glanced timidly upwards to see the cause of the unusual reflection, and then they beheld the Happy Hunter sitting in the tree looking down at them with surprise and admiration. They gazed at him face to face, but their tongues were still with wonder and could not find a word to say to him.",what material is very valuable and often used in jewelry? gold.,5,4.25,5,4.5,GPT-4
+happy-hunter-skillful-fisher,20,"When the Mikoto saw that he was discovered, he sprang down lightly from the tree and said:
+ 
+ ""I am a traveler, and as I was very thirsty I came to the well in the hopes of quenching my thirst, but I could find no bucket with which to draw the water. So I climbed into the tree, much vexed, and waited for some one to come. Just at that moment, while I was thirstily and impatiently waiting, you noble ladies appeared, as if in answer to my great need. Therefore I pray you of your mercy give me some water to drink, for I am a thirsty traveler in a strange land.""",what is a traveler? a person who moves from one place to another.,5,3.75,4.75,4.5,GPT-4
+happy-hunter-skillful-fisher,29,"Ryn Jin then dressed himself in his robes of ceremony, and went out to welcome him. In a few moments the Princess Tayotama and the Happy Hunter reached the entrance, and the Sea King and his wife bowed to the ground and thanked him for the honor he did them in coming to see them. The Sea King then led the Happy Hunter to the guest room, and placing him in the uppermost seat, he bowed respectfully before him, and said:
+ 
+ ""I am Ryn Jin, the Dragon King of the Sea, and this is my wife. Condescend to remember us forever!""",who is the ruler of the sea in a kingdom? the sea king.,4.5,4.25,2.75,4.25,GPT-4
+happy-hunter-skillful-fisher,36,"Without waiting for the King's order the cuttlefish had already started for the TAI'S dwelling, and he now returned, bringing the TAI with him. He led him before the King.
+ 
+ The TAI sat there looking frightened and ill. He certainly was in pain, for his usually red face was pale, and his eyes were nearly closed and looked but half their usual size.
+ 
+ ""Answer, O TAI!"" cried the Sea King, ""why did you not come in answer to my summons today?""
+ 
+ ""I have been ill since yesterday,"" answered the TAI; ""that is why I could not come.""
+ 
+ ""Don't say another word!"" cried out Ryn Jin angrily. ""Your illness is the punishment of the gods for stealing the Mikoto's hook.""
+ 
+ ""It is only too true!"" said the TAI; ""the hook is still in my throat, and all my efforts to get it out have been useless. I can't eat, and I can scarcely breathe, and each moment I feel that it will choke me, and sometimes it gives me great pain. I had no intention of stealing the Mikoto's hook. I heedlessly snapped at the bait which I saw in the water, and the hook came off and stuck in my throat. So I hope you will pardon me.""",what is a king? a ruler.,5,3.5,4.5,4.25,GPT-4
+happy-hunter-skillful-fisher,48,"Here he found, instead of the queer basket on which he had come to the Realm of Ryn Gu, a large crocodile waiting for him. Never had he seen such a huge creature. It measured eight fathoms in length from the tip of its tail to the end of its long mouth. The Sea King had ordered the monster to carry the Happy Hunter back to Japan. Like the wonderful basket which Shiwozuchino Okina had made, it could travel faster than any steamboat, and in this strange way, riding on the back of a crocodile, the Happy Hunter returned to his own land.",what animal is known for having a long mouth and powerful tail? a crocodile.,5,3.75,4.5,4.5,GPT-4
+happy-hunter-skillful-fisher,50,"Now the Skillful Fisher had used the lost hook as an excuse for driving his brother out of the country. When his brother had left him that day three years ago, and had not returned, he had been very glad in his evil heart and had at once usurped his brother's place as ruler of the land, and had become powerful and rich. Now in the midst of enjoying what did not belong to him, and hoping that his brother might never return to claim his rights, quite unexpectedly there stood the Happy Hunter before him.",who is a brother's male sibling? brother.,4.75,4,5,4,GPT-4
+how-molo-stole-the-lovely-rose-red,2,"Old Dragonbeard must have been a master swordsman standing midway between those of the first and of the second order. Molo, however, of whom this story tells, was a sword hero.
+ 
+ At that time there lived a young man named Tsui, whose father was a high official and the friend of the prince. And the father once sent his son to visit his princely friend, who was ill. The son was young, handsome and gifted. He went to carry out his father's instructions. When he entered the prince's palace, there stood three beautiful slave girls, who piled rosy peaches into a golden bowl, poured sugar over them and presented them to him. After he had eaten he took his leave, and his princely host ordered one of the slave girls, Rose-Red by name, to escort him to the gate. As they went along the young man kept looking back at her. And she smiled at him and made signs with her fingers. First she would stretch out three fingers, then she would turn her hand around three times, and finally she would point to a little mirror which she wore on her breast. When they parted she whispered to him: ""Do not forget me!""",what is the color of a rose? red.,5,5,4.5,5,GPT-4
+how-molo-stole-the-lovely-rose-red,4,"Said Molo: ""When she stretched out three fingers, it meant that she is quartered in the third court of the palace. When she turned round her hand three times, it meant the sum of three times five fingers, which is fifteen. When she pointed at the little mirror, she meant to say that on the fifteenth, when the moon is round as a mirror, at midnight, you are to go for her.""
+ 
+ Then the young man was roused from his confused thoughts, and was so happy he could hardly control himself.
+ 
+ But soon he grew sad again and said: ""The prince's palace is shut off as though by an ocean. How would it be possible to win into it?""",what shape is the moon when it's full? round.,5,5,5,4.75,GPT-4
+how-molo-stole-the-lovely-rose-red,5,"""Nothing easier,"" said Molo. ""On the fifteenth we will take two pieces of dark silk and wrap ourselves up in them, and thus I will carry you there. Yet there is a wild dog on guard at the slave girl's court, who is strong as a tiger and watchful as a god. No one can pass by him, so he must be killed.""
+ 
+ When the appointed day had come, the servant said: ""There is no one else in the world who can kill this dog but myself!""
+ 
+ Full of joy the youth gave him meat and wine, and the old man took a chain-hammer and disappeared with it.",where do tigers live? in the jungle.,5,4.5,4.5,4.5,GPT-4
+how-molo-stole-the-lovely-rose-red,6,"And after no more time had elapsed than it takes to eat a meal he was back again and said: ""The dog is dead, and there is nothing further to hinder us!""
+ 
+ At midnight they wrapped themselves in dark silk, and the old man carried the youth over the tenfold walls which surrounded the palace. They reached the third gateway and the gate stood ajar. Then they saw the glow of a little lamp, and heard Rose-Red sigh deeply. The entire court was silent and deserted. The youth raised the curtain and stepped into the room. Long and searchingly Rose-Red looked at him, then seized his hand.
+ 
+ ""I knew that you were intelligent, and would understand my sign language. But what magic power have you at your disposal, that you were able to get here?""",what do we use to cover windows? curtains.,5,4.75,4.75,4.5,GPT-4
+how-molo-stole-the-lovely-rose-red,7,"The youth told her in detail how Molo had helped him.
+ 
+ ""And where is Molo?"" she asked.
+ 
+ ""Outside, before the curtain,"" was his answer.",where can you typically find a curtain? in a room.,5,4.25,4.75,3.75,GPT-4
+how-molo-stole-the-lovely-rose-red,10,"Two years passed, and the youth no longer thought of any danger. Hence, when the flowers began to bloom in the spring, Rose-Red went driving in a small wagon outside the city, near the river. And there one of the prince's servants saw her, and informed his master. The latter sent for the youth, who, since he could not conceal the matter, told him the whole story exactly as it had happened.
+ 
+ Said the prince: ""The whole blame rests on Rose-Red. I do not reproach you. Yet since she is now your wife I will let the whole matter rest. But Molo will have to suffer for it!""",what is a smaller vehicle similar to a car? wagon.,5,3.75,4.5,4,GPT-4
+how-molo-stole-the-lovely-rose-red,11,"So he ordered a hundred armored soldiers, with bows and swords, to surround the house of the youth, and under all circumstances to take Molo captive. But Molo drew his dagger and flew up the high wall. Thence he looked about him like a hawk. The arrows flew as thick as rain, but not one hit him. And in a moment he had disappeared, no one knew where.
+ 
+ Yet ten years later one of his former master's servants ran across him in the South, where he was selling medicine. And he looked exactly as he had looked ten years before.",what is the opposite of capture? release.,5,5,4,4.25,GPT-4
+lucky-andrew,3,"""Hark, Lucky Andrew, do you know there will be a storm to-night?"" said
+ John Nicholas, and looked out across the sea. ""I think it would be best
+ if we stayed here until morning!""
+ 
+ ""There'll be no storm,"" said Andrew. ""The Seven Sisters have not put on
+ their fog-caps, so you may be quite at rest.""",what comes after the day? the night.,5,4,3.25,4.25,GPT-4
+lucky-andrew,4,"But his brother complained of being weary, and at length they decided to
+ remain there for the night. When Andrew awoke he found himself alone;
+ and he saw neither brother nor boat, until he came to the highest point
+ of the island. Then he discovered him far out, darting for land like a
+ sea-gull. Andrew did not understand the whole affair. There were still
+ provisions there, as well as a dish of curd, his gun and various other
+ things. So Andrew wasted but little time in thought. ""He will come back
+ this evening,"" said he. ""Only a fool loses heart so long as he can eat.""
+ But in the evening there was no brother to be seen, and Andrew waited
+ day by day, and week by week; until at last, he realized that his
+ brother had marooned him on this barren island in order to be able to
+ keep their inheritance for himself, and not have to divide it. And
+ such was the case, for when John Nicholas came in sight of land on his
+ homeward trip, he had capsized the boat, and declared that Lucky Andrew
+ had been drowned.",what do you do with a gun? you shoot it.,4.75,4,3.5,2,GPT-4
+lucky-andrew,5,"But the latter did not lose heart. He gathered drift-wood along the
+ strand, shot sea-birds, and looked for mussels and roots. He built
+ himself a raft of drift-timber, and fished with a pole that had also
+ been left behind. One day, while he was at work, he happened to notice a
+ depression or hollow in the sand, as though made by the keel of a large
+ Northland schooner, and he could plainly trace the braidings of the
+ hawsers from the strand up to the top of the island. Then he thought to
+ himself that he was in no danger, for he saw there was truth in the
+ report he had often heard, that the meer-folk made the island their
+ abode, and did much business with their ships.",what is used to catch fish? a fishing pole.,5,4.25,4.25,4.25,GPT-4
+lucky-andrew,7,"On Christmas Eve Andrew heard fiddles and music far out at sea; and when
+ he came out, he saw a glow of light that came from a great Northland
+ schooner, which was gliding toward the land--yet such a ship he had
+ never yet seen. It has a main-sail of uncommon size, which looked to him
+ to be of silk, and the most delicate tackling, as thin as though woven
+ of steel wire, and everything else was in proportion, as fine and
+ handsome as any Northlander might wish to have. The whole schooner was
+ filled with little people dressed in blue, but the girl who stood at the
+ helm was adorned like a bride, and looked as splendid as a queen, for
+ she wore a crown and costly garments. Yet any one could see that she was
+ a human being, for she was tall, and handsomer than the meer-folk. In
+ fact, Lucky Andrew thought that she was handsomer than any girl he ever
+ had seen. The schooner headed for the land where Andrew stood; but with
+ his usual presence of mind, he hurried to the fisherman's hut, pulled
+ down his gun from the wall, and crept up into the large loft and hid
+ himself, so that he could see all that passed in the hut. He soon
+ noticed that the whole room was alive with people.",what is a large ship called? schooner.,4.75,3.5,4.75,3.75,GPT-4
+lucky-andrew,8,"They filled it completely and more, and still more of them came in. Then the walls
+ began to crack, and the little hut spread out at all corners, and grew
+ so splendid and magnificent that the wealthiest merchant could not have
+ had its equal; it was almost like being in a royal castle. Tables were
+ covered with the most exquisite silver and gold. When they had eaten
+ they began to dance. Under cover of the noise, Andrew crept to the
+ look-out at the side of the roof, and climbed down. Then he ran to the
+ schooner, threw his flint-stone over it, and in order to make certain,
+ cut a cross into it with his sharp-cutting knife. When he came back
+ again, the dance was in full swing. The tables were dancing and the
+ benches and chairs--everything else in the room was dancing, too. The
+ only one who did not dance was the bride; she only sat there and looked
+ on, and when the bridegroom came to fetch her, she sent him away. For
+ the moment there was no thought of stopping.",what do you use a knife for? to cut food.,4.25,4.25,4.75,4.5,GPT-4
+lucky-andrew,9,"The fiddler knew neither rest nor repose, and did not pass his cap, but played merrily on with his left hand, and beat time with his foot, until he was dripping with
+ sweat, and the fiddle was hidden by the dust and smoke. When Andrew
+ noticed that his own feet began to twitch where he was standing, he
+ thought to himself: ""Now I had better shoot away, or else he will play
+ me right off the ground!"" So he turned his gun, thrust it through the
+ window, and shot it off over the bride's head; but upside down,
+ otherwise the bullet would have hit him. The moment the shot crashed,
+ all the troll-folk tumbled out of the door together; but when they saw
+ that the schooner was banned on the shore, they wailed and crept into a
+ hole in the hill. But all the gold and silver dishes were left behind,
+ and the bride, too, was still sitting there. She told Lucky Andrew that
+ she had been carried into the hill when she was only a small child.
+ Once, when her mother had gone to the pen to attend to the milking, she
+ had taken her along; but when she had to go home for a moment, she left
+ the child sitting under a juniper-bush, and told her that she might eat
+ the berries if she only repeated three times:
+ 
+  ""I eat juniper-berries blue,
+  Wherein Jesu's cross I view.
+  I eat whortle-berries red,
+  Since 'twas for my sake He bled!""",what are juniper berries used for? making gin.,5,4.5,5,4,GPT-4
+lucky-andrew,12,"The smoke and the heat nearly killed the eavesdropper in the loft, and in order to
+ catch his breath and get some fresh air, he tried to crawl out of the
+ look-out in the roof; yet he was of much heavier build than his brother,
+ stuck fast and could move neither in nor out. Then he grew frightened
+ and began to scream; but the goblins screamed much louder, and roared
+ and howled, and thumped and clamored inside and outside the hut. But
+ when the cock crowed they disappeared, and John Nicholas freed himself,
+ too. Yet when he returned home from his trip, he had lost his reason,
+ and after that the same cold, sinister screams which are the mark of the
+ troll in the Northland, might often be heard sounding from store-rooms
+ and lofts where he happened to be. Before his death, however, his reason
+ returned, and he was buried in consecrated ground, as they say. But
+ after that time no human foot ever trod the sand-banks again. They sank,
+ and the meer-folk, it is believed, went to the Lekang Islands. Andrew's
+ luck held good; no ship made more successful trips than his own; but
+ whenever he came to the Lekang Islands he lay becalmed--the goblins went
+ aboard or ashore with their goods--but after a time he had fair winds,
+ whether he happened to want to go to Bergen, or sail home. He had many
+ children, and all of them were bright and vigorous, yet every one of
+ them lacked the upper joint of the little finger of his left hand.",what can make a frightful noise? a scream.,5,3.25,4.75,3.5,GPT-4
+old-hop-giant,2,"But the rich neighbor wanted the meadow for himself alone, and told
+ the poor one that he would drive him out of house and home if he did
+ not come to an agreement with him that whichever one of them mowed the
+ largest stretch of the meadowland in a single day, should receive the
+ entire meadow.",what is the activity of cutting grass in a field called? mowing.,5,5,5,5,GPT-4
+old-hop-giant,3,"Now the rich neighbor got together as many mowers as ever he could;
+ but the poor one could not hire a single man. At last he despaired
+ altogether and wept, because he did not know how he could manage to
+ get so much as a bit of hay for the cow.",what do you use to cut hay? a mower.,5,4.5,4.5,4.25,GPT-4
+old-hop-giant,4,"Then it was that a large man stepped up to him and said: ""Do not
+ grieve so. I can tell you what you ought to do. When the mowing
+ begins, just call out 'Old Hopgiant!' three times in succession, and
+ you'll not be at a loss, as you shall see for yourself."" And with that
+ he disappeared.",how many times should you call out 'old hopgiant!' according to the large man? three times.,5,5,2,3,GPT-4
+old-hop-giant,7,"And then he cried for the third time: ""Old Hopgiant!"" And there
+ appeared a fellow of truly horrible size, with a scythe as large as a
+ ship's mast.",what tool is used to cut grass? a scythe.,5,4,4.5,4.75,GPT-4
+old-hop-giant,8,"And now the merriment of the rich peasant's mowers came to an end. For
+ when the giant began to mow and fling about his scythe, they were
+ frightened at the strength he put into his work. And before they knew
+ it he had mown half the meadow.",what is a scythe used for? for mowing.,4.75,4.75,4.75,4.75,GPT-4
+old-hop-giant,9,"Then the rich neighbor fell into a rage, rushed up and gave the giant
+ a good kick. But that did not help him, for his foot stuck to the
+ giant, while the latter no more felt the kick than if it had been a
+ flea-bite, and kept right on working.",what does a neighbor do? live nextdoor.,4.5,2.25,4.5,3,GPT-4
+old-hop-giant,10,"Then the rich neighbor thought of a scheme to get free, and gave the
+ giant a kick with his other foot; but this foot also stuck fast, and
+ there he hung like a tick. Old Hopgiant mowed the whole meadow, and
+ then flew up into the air, and the rich man had to go along hanging to
+ him like a hawser. And thus the poor neighbor was left sole master of
+ the place.",what do we call someone who has lots of money? rich.,4.25,4.75,4.75,4.5,GPT-4
+the-flower-queens-daughter,1,"A young Prince was riding one day through a meadow that stretched for miles in front of him, when he came to a deep open ditch. He was turning aside to avoid it, when he heard the sound of someone crying in the ditch. He dismounted from his horse, and stepped along in the direction the sound came from. To his astonishment he found an old woman, who begged him to help her out of the ditch. The Prince bent down and lifted her out of her living grave, asking her at the same time how she had managed to get there.
+ 
+ 'My son,' answered the old woman, 'I am a very poor woman, and soon after midnight I set out for the neighbouring town in order to sell my eggs in the market on the following morning; but I lost my way in the dark, and fell into this deep ditch, where I might have remained for ever but for your kindness.'",what animal lays eggs? a chicken.,4.5,3.75,4.75,4.5,GPT-4
+the-flower-queens-daughter,5,"No, I do not,' answered the old man. 'But if you go straight along this road for a year, you will reach a hut where my father lives, and possibly he may be able to tell you.'
+ 
+ The Prince thanked him for his information, and continued his journey for a whole year along the same road, and at the end of it came to the little hut, where he found a very old man. He asked him the same question, and the old man answered, 'No, I do not know where the Dragon lives. But go straight along this road for another year, and you will come to a hut in which my father lives. I know he can tell you.'",what is the opposite of a prince? a princess.,5,4.75,4.75,4.25,GPT-4
+the-flower-queens-daughter,6,"And so the Prince wandered on for another year, always on the same road, and at last reached the hut where he found the third old man. He put the same question to him as he had put to his son and grandson; but this time the old man answered, 'The Dragon lives up there on the mountain, and he has just begun his year of sleep. For one whole year he is always awake, and the next he sleeps. But if you wish to see the Flower Queen's daughter go up the second mountain: the Dragon's old mother lives there, and she has a ball every night, to which the Flower Queen's daughter goes regularly.'
+ 
+ So the Prince went up the second mountain, where he found a castle all made of gold with diamond windows. He opened the big gate leading into the courtyard, and was just going to walk in, when seven dragons rushed on him and asked him what he wanted?",what are windows made of? glass.,5,4.5,4.75,5,GPT-4
+the-flower-queens-daughter,10,"I know what you want of me,' the bird said. 'You are looking for the Mother Dragon's mare who is galloping about among the clouds. I will summon all the eagles of the air together, and order them to catch the mare and bring her to you.' And with these words the King of the Eagles flew away. Towards evening the Prince heard a mighty rushing sound in the air, and when he looked up he saw thousands of eagles driving the mare before them. They sank at his feet on to the ground and gave the mare over to him. Then the Prince rode home to the old Mother Dragon, who was full of wonder when she saw him, and said, 'You have succeeded to-day in looking after my mare, and as a reward you shall come to my ball to-night.' She gave him at the same time a cloak made of copper, and led him to a big room where several young he-dragons and she-dragons were dancing together. Here, too, was the Flower Queen's beautiful daughter. Her dress was woven out of the most lovely flowers in the world, and her complexion was like lilies and roses. As the Prince was dancing with her he managed to whisper in her ear, 'I have come to set you free!'",what is the baby bird of an eagle called? an eaglet.,5,5,5,4.5,GPT-4
+the-flower-queens-daughter,11,"Then the beautiful girl said to him, 'If you succeed in bringing the mare back safely the third day, ask the Mother Dragon to give you a foal of the mare as a reward.'
+ 
+ The ball came to an end at midnight, and early next morning the Prince again led the Mother Dragon's mare out into the meadow. But again she vanished before his eyes. Then he took out his little bell and rang it twice.
+ 
+ In a moment the King of the Foxes stood before him and said: 'I know already what you want, and will summon all the foxes of the world together to find the mare who has hidden herself in a hill.'",what sound does a bell make? it rings.,4,3.75,5,3.75,GPT-4
+the-flower-queens-daughter,12,"With these words the King of the Foxes disappeared, and in the evening many thousand foxes brought the mare to the Prince.
+ 
+ Then he rode home to the Mother-Dragon, from whom he received this time a cloak made of silver, and again she led him to the ball-room.
+ 
+ The Flower Queen's daughter was delighted to see him safe and sound, and when they were dancing together she whispered in his ear: 'If you succeed again to-morrow, wait for me with the foal in the meadow. After the ball we will fly away together.'",what do you wear to keep warm? a cloak.,5,3,4,4,GPT-4
+the-flower-queens-daughter,13,"On the third day the Prince led the mare to the meadow again; but once more she vanished before his eyes. Then the Prince took out his little bell and rang it three times.
+ 
+ In a moment the King of the Fishes appeared, and said to him: 'I know quite well what you want me to do, and I will summon all the fishes of the sea together, and tell them to bring you back the mare, who is hiding herself in a river.'",what sound does a bell make? a ring.,4.75,4.5,5,4.5,GPT-4
+the-sea-king-gift,1,"There was once a fisherman who was called Salmon, and his Christian name
+ was Matte. He lived by the shore of the big sea; where else could he
+ live? He had a wife called Maie; could you find a better name for her?
+ In winter they dwelt in a little cottage by the shore, but in spring
+ they flitted to a red rock out in the sea and stayed there the whole
+ summer until it was autumn. The cottage on the rock was even smaller
+ than the other; it had a wooden bolt instead of an iron lock to the
+ door, a stone hearth, a flagstaff, and a weather-cock on the roof.
+ 
+ The rock was called Ahtola, and was not larger than the market-place
+ of a town. Between the crevices there grew a little rowan tree and four
+ alder bushes. Heaven only knows how they ever came there; perhaps they
+ were brought by the winter storms. Besides that, there flourished some
+ tufts of velvety grass, some scattered reeds, two plants of the yellow
+ herb called tansy, four of a red flower, and a pretty white one; but the
+ treasures of the rock consisted of three roots of garlic, which Maie had
+ put in a cleft. Rock walls sheltered them on the north side, and the
+ sun shone on them on the south. This does not seem much, but it sufficed
+ Maie for a herb plot.",what season comes after winter? spring.,5,5,4.75,5,GPT-4
+the-sea-king-gift,5,"Maie was silent. This question so struck her to the heart that she could
+ not reply.
+ 
+ 'We have no cow,' Matte answered; 'but we have good smoked herring, and
+ can cook them in a couple of hours.'
+ 
+ 'All right, then, that will do,' said the students, as they flung
+ themselves down on the rock, while fifty silvery-white herring were
+ turning on the spit in front of the fire.
+ 
+ 'What's the name of this little stone in the middle of the ocean?' asked
+ one of them.
+ 
+ 'Ahtola,' answered the old man.
+ 
+ 'Well, you should want for nothing when you live in the Sea King's
+ dominion.'",what lives in the ocean? fish.,4.75,2.75,4.5,4.5,GPT-4
+the-sea-king-gift,12,"About midnight the fisherman sat up, and said to his wife:
+ 
+ 'Dost thou hear anything?'
+ 
+ 'No,' said she.
+ 
+ 'I think the twirling of the weathercock on the roof bodes ill,' said
+ he; 'we shall have a storm.'
+ 
+ 'Oh, it is nothing but your fancy,' said his wife.
+ 
+ Matte lay down, but soon rose again.
+ 
+ 'The weathercock is squeaking now,' said he.
+ 
+ 'Just fancy! Go to sleep,' said his wife; and the old man tried to.
+ 
+ For the third time he jumped out of bed.
+ 
+ 'Ho! how the weather-cock is roaring at the pitch of its voice, as if it
+ had a fire inside it! We are going to have a tempest, and must bring in
+ the net.'",what is a tempest? a violent storm.,5,5,5,4.5,GPT-4
+the-sea-king-gift,15,"It is all very fine to possess a cow,' said Matte, as he cleaned the
+ fish; 'but what are we going to feed her on?'
+ 
+ 'We shall find some means,' said his wife; and the cow found the means
+ herself. She went out and cropped the seaweed which grew in great
+ abundance near the shore, and always kept in good condition. Every one
+ Prince alone excepted, thought she was a clever beast; but Prince barked
+ at her, for he had now got a rival.
+ 
+ From that day the red rock overflowed with milk and junkets, and every
+ net was filled with fish. Matte and Maie grew fat on this fine living,
+ and daily became richer. She churned quantities of butter, and he hired
+ two men to help him in his fishing. The sea lay before him like a big
+ fish tank, out of which he hauled as many as he required; and the cow
+ continued to fend for herself. In autumn, when Matte and Maie went
+ ashore, the cow went to sea, and in spring, when they returned to the
+ rock, there she stood awaiting them.",where does seaweed grow? in the ocean.,5,4.5,5,5,GPT-4
+the-sea-king-gift,17,"This annoyed Maie, but nevertheless she rowed out to sea on Sunday night
+ and sang as before:
+ 
+  Oh, Ahti, with the long, long beard,
+  Who dwellest in the deep blue sea,
+  A thousand cows are in thy herd,
+  I pray thee give three unto me.
+ 
+ The following morning, instead of one, three cows stood on the island,
+ and they all ate seaweed and fended for themselves like the first one.",what day comes after saturday? sunday.,5,5,5,4.75,GPT-4
+the-sea-king-gift,18,"Art thou satisfied now?' said Matte to his wife.
+ 
+ 'I should be quite satisfied,' said his wife, 'if only I had two
+ servants to help, and if I had some finer clothes. Don't you know that I
+ am addressed as Madam?'
+ 
+ 'Well, well,' said her husband. So Maie got several servants and clothes
+ fit for a great lady.
+ 
+ 'Everything would now be perfect if only we had a little better dwelling
+ for summer. You might build us a two-storey house, and fetch soil to
+ make a garden. Then you might make a little arbour up there to let
+ us have a sea-view; and we might have a fiddler to fiddle to us of an
+ evening, and a little steamer to take us to church in stormy weather.'
+ 
+ 'Anything more?' asked Matte; but he did everything that his wife
+ wished. The rock Ahtola became so grand and Maie so grand that all the
+ sea-urchins and herring were lost in wonderment. Even Prince was fed
+ on beefsteaks and cream scones till at last he was as round as a butter
+ jar.
+ 
+ 'Are you satisfied now?' asked Matte.
+ 
+ 'I should be quite satisfied,' said Maie, 'if only I had thirty cows. At
+ least that number is required for such a household.'
+ 
+ 'Go to the fairies,' said Matte.",what is the creamy food that is usually put on scones and pastries? butter.,5,4.75,4.75,4.5,GPT-4
+the-sea-king-gift,21,"Whence comes this gust of wind?' said Maie; and as she spoke the sea
+ opened and swallowed up the steamer. Maie sank to the bottom like a
+ stone, but, stretching out her arms and legs, she rose to the surface,
+ where she found the fiddler's fiddle, and used it as a float. At the
+ same moment she saw close beside her the terrible head of Ahti, and he
+ had only half a beard!
+ 
+ 'Why did you throw stones at me?' roared the sea-king.
+ 
+ 'Oh, your majesty, it was a mistake! Put some bear's grease on your
+ beard and that will soon make it grow again.'
+ 
+ 'Dame, did I not give you all you asked for--nay, even more?'
+ 
+ 'Truly, truly, your majesty. Many thanks for the cows.'
+ 
+ 'Well, where is the gold from the sun and the silver from the moon that
+ you promised me?'
+ 
+ 'Ah, your majesty, they have been scattered day and night upon the sea,
+ except when the sky was overcast,' slyly answered Maie.
+ 
+ 'I'll teach you!' roared the sea-king; and with that he gave the fiddle
+ such a 'puff' that it sent the old woman up like a sky-rocket on to her
+ island. There Prince lay, as famished as ever, gnawing the carcase of
+ a crow. There sat Matte in his ragged grey jacket, quite alone, on the
+ steps of the old hut, mending a net.",what instrument do you use to fish? a net.,5,4,4.75,4.5,GPT-4
+the-wee-bannock,2,"There was once an old man and his wife, who lived in a dear little
+ cottage by the side of a burn. They were a very canty and contented
+ couple, for they had enough to live on, and enough to do. Indeed, they considered themselves quite rich, for, besides their cottage and their garden, they possessed two sleek cows, five hens and a cock, an old cat, and two kittens.
+ 
+ The old man spent his time looking after the cows, and the hens, and the garden; while the old woman kept herself busy spinning.
+ 
+ One day, just after breakfast, the old woman thought that she would like an oatmeal bannock for her supper that evening, so she took down her bakeboard, and put on her girdle, and baked a couple of fine cakes, and when they were ready she put them down before the fire to harden.",what do kittens grow into? cats.,5,4.75,5,5,GPT-4
+the-wee-bannock,5,"So she jumped up with her lint and her lint cards, and the tailor jumped up with his great shears, and one apprentice grasped the line measure, while another took up the saucer full of pins; and they all tried to catch the wee bannock. But it dodged them round and round the fire, and at last it got safely out of the door and ran down the road, with one of the apprentices after it, who tried to snip it in two with his shears.
+ 
+ It ran too quickly for him, however, and at last he stopped and went
+ back to the house, while the wee bannock ran on until it came to a tiny cottage by the roadside. It trundled in at the door, and there was a weaver sitting at his loom, with his wife beside him, winding a clue of yarn.",what do you use to measure length? a measuring tape.,5,4.25,4.25,4.75,GPT-4
+the-wee-bannock,6,"""What's that, Tibby?"" said the weaver, with a start as the little cake
+ flew past him.
+ 
+ ""Oh!"" cried she in delight, jumping to her feet, ""It is a wee bannock. I wonder where it came from?""
+ 
+ ""Dinna bother your head about that, Tibby,"" said her man, ""but grip it, my woman, grip it.""",what do you need to start a fire in a weaver? an ember.,5,2.5,3.75,2.5,GPT-4
+the-wee-bannock,7,"But it was not so easy to get hold of the wee bannock. It was in vain
+ that the Goodwife threw her clue at it, and that the Goodman tried to chase it into a corner and knock it down with his shuttle. It dodged, and turned, and twisted, like a thing bewitched, till at last it flew out at the door again, and vanished down the hill, ""for all the world,"" as the old woman said, ""like a new tarred sheep, or a daft cow.""
+ 
+ In the next house that it came to it found the Goodwife in the kitchen, kirning. She had just filled her kirn, and there was still some cream
+ standing in the bottom of her cream jar.
+ 
+ ""Come away, little bannock,"" she cried when she saw it. ""Thou art come in just the nick of time, for I am beginning to feel hungry, and I'll have cakes and cream for my dinner.""",what can you use cream to make? butter.,4.75,4.75,4.75,4.75,GPT-4
+the-wee-bannock,10,"""If there be one thing I am fond of, it is a glass of ale and a
+ well-toasted cake,"" he cried. ""So come inside here, and welcome to you.""
+ 
+ But as soon as the little bannock heard of the ale, it turned and ran
+ out of the smithy as fast as it could, and the disappointed smith picked
+ up his hammer and ran after it. And when he saw that he could not catch
+ it, he flung his heavy hammer at it, in the hope of knocking it down,
+ but, luckily for the little cake, he missed his aim.
+ 
+ After this the bannock came to a farmhouse, with a great stack of peats
+ standing at the back of it. In it went, and ran to the fireside. In this
+ house the master had all the lint spread out on the floor, and was
+ cloving it with an iron rod, while the mistress was heckling what he had already cloven.",what is a tool used to hit things? a hammer.,4.75,4.5,4,4.5,GPT-4
+the-wee-bannock,14,"But the bannock did not wait until the door was sneckit. It turned and
+ ran as fast as it could, and the shepherd and his wife and all the
+ bairns ran after it, with their spoons in their hands, in hopes of
+ catching it.
+ 
+ And when the shepherd saw that it could run faster than they could, he threw his bonnet at it, and almost struck it; but it escaped all these dangers, and soon it came to another house, where the folk were just going to bed.
+ 
+ The Goodman was half undressed, and the Goodwife was raking the cinders carefully out of the fire.",what is the opposite of undressed? dressed.,5,5,4.75,4.25,GPT-4
+the-wee-bannock,15,"""What's that?"" said he, ""for the bowl of brose that I had at supper-time wasn't very big.""
+ 
+ ""Catch it, then,"" answered his wife, ""and I'll have a bit, too. Quick!
+ quick! Throw your coat over it or it will be away.""
+ 
+ So the Goodman threw his coat right on the top of the little bannock,and almost managed to smother it; but it struggled bravely, and got out,breathless and hot, from under it. Then it ran out into the grey light again, for night was beginning to fall, and the Goodman ran out after it, without his coat. He chased it and chased it through the stackyard and across a field, and in amongst a fine patch of whins. Then he lost it; and, as he was feeling cold without his coat, he went home.",what is the opposite of cold? hot.,5,5,4.75,5,GPT-4
